@@ -16,8 +16,6 @@ Machine Learning lab experiments in Python, as Jupyter notebooks with saved outp
 | 7 | [ML_Expt7_Bayesian_Network](ML_Expt7_Bayesian_Network.ipynb) | Bayesian networks (burglary alarm) | Defined in the notebook |
 | 8 | [ML_Expt8_K_Means_Clustering](ML_Expt8_K_Means_Clustering.ipynb) | K-Means clustering: elbow, silhouette, Davies-Bouldin | Synthetic blobs, wine quality |
 
-Extra: [linearregression.ipynb](linearregression.ipynb), a simple linear regression walkthrough.
-
 ## Getting started
 
 ```bash
