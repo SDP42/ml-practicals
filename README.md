@@ -6,15 +6,15 @@ Machine Learning lab experiments in Python, as Jupyter notebooks with saved outp
 
 | # | Notebook | Topic | Data |
 |---|---|---|---|
-| 0 | [ML_Expt0](ML_Expt0.ipynb) | Exploratory data analysis and visualization | Formula 1 drivers |
-| 1 | [ML_Expt1](ML_Expt1.ipynb) | Linear regression from scratch (least squares, gradient descent) | Small sample, salary data |
-| 2 | [ML_Expt2](ML_Expt2.ipynb) | Logistic regression from scratch and with scikit-learn | User purchase data |
-| 3 | [ML_Expt3](ML_Expt3.ipynb) | Decision trees (ID3 from scratch and scikit-learn) | Infection data, Iris |
-| 4 | [ML_Expt4](ML_Expt4.ipynb) | Linear, binomial and multi-class logistic regression | Heart failure records, student performance |
-| 5 | [ML_Expt5](ML_Expt5.ipynb) | Ensemble learning: bagging, random forest, boosting, voting, stacking | Breast cancer, diabetes |
-| 6 | [ML_Expt6](ML_Expt6.ipynb) | Support vector machines: SVC kernels and SVR | Breast cancer, make_moons, MNIST, real estate |
-| 7 | [ML_Expt7](ML_Expt7.ipynb) | Bayesian networks (burglary alarm) | Defined in the notebook |
-| 8 | [ML_Expt8](ML_Expt8.ipynb) | K-Means clustering: elbow, silhouette, Davies-Bouldin | Synthetic blobs, wine quality |
+| 0 | [ML_Expt0_Exploratory_Data_Analysis](ML_Expt0_Exploratory_Data_Analysis.ipynb) | Exploratory data analysis and visualization | Formula 1 drivers |
+| 1 | [ML_Expt1_Linear_Regression](ML_Expt1_Linear_Regression.ipynb) | Linear regression from scratch (least squares, gradient descent) | Small sample, salary data |
+| 2 | [ML_Expt2_Logistic_Regression](ML_Expt2_Logistic_Regression.ipynb) | Logistic regression from scratch and with scikit-learn | User purchase data |
+| 3 | [ML_Expt3_Decision_Tree](ML_Expt3_Decision_Tree.ipynb) | Decision trees (ID3 from scratch and scikit-learn) | Infection data, Iris |
+| 4 | [ML_Expt4_Regression_Analysis](ML_Expt4_Regression_Analysis.ipynb) | Linear, binomial and multi-class logistic regression | Heart failure records, student performance |
+| 5 | [ML_Expt5_Ensemble_Learning](ML_Expt5_Ensemble_Learning.ipynb) | Ensemble learning: bagging, random forest, boosting, voting, stacking | Breast cancer, diabetes |
+| 6 | [ML_Expt6_Support_Vector_Machine](ML_Expt6_Support_Vector_Machine.ipynb) | Support vector machines: SVC kernels and SVR | Breast cancer, make_moons, MNIST, real estate |
+| 7 | [ML_Expt7_Bayesian_Network](ML_Expt7_Bayesian_Network.ipynb) | Bayesian networks (burglary alarm) | Defined in the notebook |
+| 8 | [ML_Expt8_K_Means_Clustering](ML_Expt8_K_Means_Clustering.ipynb) | K-Means clustering: elbow, silhouette, Davies-Bouldin | Synthetic blobs, wine quality |
 
 Extra: [linearregression.ipynb](linearregression.ipynb), a simple linear regression walkthrough.
 
